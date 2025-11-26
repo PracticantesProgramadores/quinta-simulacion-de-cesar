@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahorcado Educativo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<section id="landing" class="landing">
+  <div class="landing-inner">
+    <h1 class="hero-title">Ahorcado educativo</h1>
+    <p class="hero-sub">Descubre conceptos clave de biología reproductiva jugando.</p>
+    <div class="topics">
+      <span class="topic-tag">Dimorfismo sexual</span>
+      <span class="topic-tag">Variabilidad genética</span>
+      <span class="topic-tag">Genética</span>
+      <span class="topic-tag">Diploide</span>
+      <span class="topic-tag">Haploide</span>
+      <span class="topic-tag">Gametos</span>
+      <span class="topic-tag">Óvulo</span>
+      <span class="topic-tag">Espermatozoide</span>
+      <span class="topic-tag">Meiosis</span>
+      <span class="topic-tag">Fecundación</span>
+      <span class="topic-tag">Reproducción</span>
+      <span class="topic-tag">Sexual</span>
+      <span class="topic-tag">Asexual</span>
+      <span class="topic-tag">Ovulíparos</span>
+      <span class="topic-tag">Ovíparo</span>
+      <span class="topic-tag">Ovíparos</span>
+      <span class="topic-tag">Vivíparo</span>
+      <span class="topic-tag">Vivíparos</span>
+      <span class="topic-tag">Ovovivíparos</span>
+      <span class="topic-tag">Polinización</span>
+      <span class="topic-tag">Gemación</span>
+      <span class="topic-tag">Fragmentación</span>
+      <span class="topic-tag">Esporulación</span>
+      <span class="topic-tag">Poliembrionía</span>
+      <span class="topic-tag">Partenogénesis</span>
+    </div>
+    <button id="startBtn" class="btn cta">Comenzar juego</button>
+  </div>
+  <div class="bg-deco"></div>
+  <div class="bg-deco2"></div>
+</section>
+<div id="game" class="app hidden">
+  <h1>Ahorcado educativo</h1>
+  <div class="status">
+    <div id="round">Palabra 1 de 5</div>
+    <div id="attempts">Intentos: 6</div>
+    <div id="timer" class="timer">00:00</div>
+  </div>
+  <div id="hangman" class="hangman">
+    <div class="gallow">
+      <div class="post"></div>
+      <div class="beam"></div>
+      <div class="rope"></div>
+    </div>
+    <div class="parts">
+      <div class="man">
+        <div class="head"></div>
+        <div class="body"></div>
+        <div class="arm left"></div>
+        <div class="arm right"></div>
+        <div class="leg left"></div>
+        <div class="leg right"></div>
+      </div>
+    </div>
+  </div>
+  <div id="word" class="word"></div>
+  <div id="keyboard" class="keyboard"></div>
+  <div id="message" class="message"></div>
+  <div id="definition" class="definition"></div>
+  <div class="controls">
+    <button id="nextBtn" class="btn hidden">Siguiente</button>
+    <button id="restartBtn" class="btn hidden">Reiniciar</button>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
